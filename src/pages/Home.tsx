@@ -50,8 +50,8 @@ export const Home = () => {
             <h3>he/him</h3>
           </div>
           <div className="texttoright">
-            <h4>... works as a Senior Product Designer at Ecosia.</h4>
-            <h4>... is a Canadian living in Amsterdam, Netherlands.</h4>
+            <h4>... works as a Senior Product Designer at Delivery Hero.</h4>
+            <h4>... is a Canadian living in Singapore.</h4>
             <h4>... has no opinion on having pineapples on his pizzas.</h4>
           </div>
         </div>
